@@ -1,0 +1,52 @@
+MERCEDES-AMG SL 63 FOR GTA VI - LICENSE
+Copyright (c) 2026 H4zeyaf ("the author"). All rights reserved.
+
+1. WHAT YOU MAY DO
+   You may download this mod from where the author published it, install it and
+   use it in your own game, for free and for private use. You may change the
+   settings in sl63.ini and change the files for yourself, as long as you keep the
+   changed files to yourself. Screenshots, videos and streams that show the mod
+   are welcome, also ones that earn money through ads. A link to the mod's page
+   is appreciated.
+
+2. NO REDISTRIBUTION
+   You may not upload, mirror, share, re-host or hand on this mod or any part of
+   it (models, textures, data, plugin, documentation), changed or unchanged, on
+   any site, server, chat or drive, and not in a mod pack, collection, launcher
+   or installer. To share the mod, share the link to the author's page.
+   You may not take parts of it for another mod, or convert it to another game,
+   without the author's written permission.
+
+3. NO PROFIT
+   You may not sell, rent or license this mod or any part of it, put it behind a
+   paywall, a subscription, a donation requirement, early access or link
+   shorteners that pay, bundle it with a paid product or service, or offer it as
+   a reward for money.
+
+4. CREDITS STAY
+   You may not claim this mod as your own work, or remove or change this license
+   or the credits.
+
+5. OTHER PEOPLE'S WORK
+   This license covers only what H4zeyaf made and has the right to license. It
+   gives nobody any rights in the work of others:
+   - The car's shapes are based on the Mercedes-AMG SL63 mod for BeamNG.drive by
+     Phaien, who keeps all rights in that work.
+   - The Mansory kit's shapes are based on a model from Sketchfab, whose
+     maker keeps all rights in that work.
+   - Data of Grand Theft Auto VI belongs to Rockstar Games and Take-Two
+     Interactive. You need your own copy of the game.
+   - Mercedes-Benz, AMG and other names and logos belong to their owners.
+   This is an unofficial fan project. It is not made, supported or approved by
+   any of them.
+
+6. NO WARRANTY
+   The mod comes as it is, without any warranty. You use it at your own risk. As
+   far as the law allows, the author is not liable for any damage, including
+   lost or broken save games. Back up your saves.
+
+7. END
+   If you break these terms, your permission to use the mod ends and you have to
+   delete it. The author may change these terms for later versions.
+
+For anything not allowed here, ask the author first.
