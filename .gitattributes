@@ -1,1 +1,8 @@
 *.zip -text
+*.xz -text
+*.zcd -text
+*.png -text
+*.jpg -text
+*.tga -text
+*.DDS -text
+*.dds -text

@@ -1,0 +1,14 @@
+{
+ "about": "The SL63 drives like the R8: the Comet S2's handling as it is (the author, 30 December 2026: the SL63's own felt real but not fun for this game). Only the eight numbers below are kept from before, the Zion Cabrio's way up, way down and height, so that the car sits in its arches as it did. The old handling: work/old/handling.build-13.json.",
+ "base": "comet7",
+ "set": {
+  "C746F5ED.A7494918[0].F1CA7F6C": [0.12, "springs: way up, way down and height stay the Zion's"],
+  "C746F5ED.A7494918[0].4E8CB375": [-0.15, ""],
+  "C746F5ED.A7494918[0].72D22009": [0.015, ""],
+  "C746F5ED.A7494918[0].EFB55BA5": [0.28, ""],
+  "C746F5ED.A7494918[1].F1CA7F6C": [0.12, ""],
+  "C746F5ED.A7494918[1].4E8CB375": [-0.15, ""],
+  "C746F5ED.A7494918[1].72D22009": [0.015, ""],
+  "C746F5ED.A7494918[1].EFB55BA5": [0.27, ""]
+ }
+}

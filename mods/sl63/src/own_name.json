@@ -1,0 +1,10 @@
+{
+ "never change once released": "item and kit: a save that owns the car names them",
+ "item": "0f59b7a3",
+ "kit": "de04b879",
+ "like": "89218095",
+ "about": "item: Wyman '70 Riata, a catalogue entry whose kit no car of the game has, worth 80,000. like: the one item with the same prices to the dollar plus those for registering (20,000) and Scooter Bros (10,000), found in the running game with src/car-tools/live/prices.py. Until build 06 it was the GT63's, which has other prices: the plugin refused",
+ "brand": ["1c0946cd", "Mercedes-AMG"],
+ "model": ["991c85a4", "SL 63"],
+ "item name": "Mercedes-AMG SL 63"
+}
